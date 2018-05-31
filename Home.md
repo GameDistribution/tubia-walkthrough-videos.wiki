@@ -28,6 +28,17 @@ window["TUBIA_OPTIONS"] = {
     fjs.parentNode.insertBefore(js, fjs);
 }(document, 'script', 'tubia-playerjs'));
 ```
+You can also initialise the Tubia instance by simply (re)creating it. This is useful for when you want to load Tubia within a web application.
+```
+new Tubia.Player.default({
+    "container": '[YOUR CONTAINER ELEMENT ID HERE]',
+    "publisherId": '[YOUR PUBLISHER ID HERE]',
+    "gameId": '[YOUR GAME ITS IDENTIFIER]',
+    "title": '[YOUR GAME ITS TITLE]',
+    "gdprTracking": [SET BY YOUR GDPR SOLUTION],
+    "gdprTargeting": [SET BY YOUR GDPR SOLUTION],
+});
+```
 
 ## Callbacks & Properties
 ### Properties
