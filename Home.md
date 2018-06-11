@@ -24,7 +24,7 @@ window["TUBIA_OPTIONS"] = {
     if (d.getElementById(id)) return;
     js = d.createElement(s);
     js.id = id;
-    js.src = 'https://player.tubia.com/libs/gd/gd.min.js';
+    js.src = 'https://player.tubia.com/libs/gd/gd.js';
     fjs.parentNode.insertBefore(js, fjs);
 }(document, 'script', 'tubia-playerjs'));
 ```
