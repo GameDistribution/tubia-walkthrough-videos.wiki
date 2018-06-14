@@ -6,10 +6,35 @@ Tubia.com offers walkthrough video’s to gaming publishers, for free. Many game
 Running into any issues? <a href="support@tubia.com" target="_blank">support@tubia.com</a>
 
 ## Implementation within a page
-The player should be implemented within a page by loading it through our CDN. Specific information of the player features and usages can be found at the <a href="https://github.com/GameDistribution/tubia-walkthrough-videos/wiki" target="_blank">wiki</a>.
+The player should be implemented within a page by loading it through our CDN.
 
-### Example
-#### Embed as web component
+### Embed as <iframe>
+It is also possible to embed the Tubia video player within a simple <iframe> element. However, you won't be able to hook into the callbacks.
+```
+<iframe 
+    scrolling="no" 
+    frameborder="0" 
+    allowfullscreen="allowfullscreen" 
+    style="margin: 0px; padding: 0px;" width="640" height="480" 
+    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&pageurl=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&langcode=[LANGUAGE CODE - REGION CODE]">
+</iframe>
+```
+Use the following query variables.
+
+| Property | Mandatory | Default |
+| --- | --- | --- |
+| publisherid | Yes | '' |
+| gameid | Yes | '' |
+| title | Yes | '' |
+| pageurl | Yes | '' |
+| colormain | No | '' |
+| coloraccent | No | '' |
+| gdprtracking | Mandatory for European end-users | '' |
+| gdprtargeting | Mandatory for European end-users | '' |
+| langcode | No | 'en-us' |
+| debug | No | '' |
+
+### Embed as web component
 Add the following script to your document.
 ```
 window["TUBIA_OPTIONS"] = {
@@ -42,34 +67,8 @@ new Tubia.Player.default({
 });
 ```
 
-#### Embed as <iframe>
-It is also possible to embed the Tubia video player within a simple <iframe> element. However, you won't be able to hook into the callbacks.
-```
-<iframe 
-    scrolling="no" 
-    frameborder="0" 
-    allowfullscreen="allowfullscreen" 
-    style="margin: 0px; padding: 0px;" width="640" height="480" 
-    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&pageurl=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&langcode=[LANGUAGE CODE - REGION CODE]">
-</iframe>
-```
-Use the following query variables. Descriptions of each variable can be found in the next chapter.
-
-| Property | Mandatory | Default |
-| --- | --- | --- |
-| publisherid | Yes | '' |
-| gameid | Yes | '' |
-| title | Yes | '' |
-| pageurl | Yes | '' |
-| colormain | No | '' |
-| coloraccent | No | '' |
-| gdprtracking | Mandatory for European end-users | '' |
-| gdprtargeting | Mandatory for European end-users | '' |
-| langcode | No | 'en-us' |
-| debug | No | '' |
-
-## Callbacks & Properties
-### Properties
+#### Callbacks & Properties
+##### Properties
 You can use the following properties:
 
 | Property | Mandatory | Default | Description |
@@ -85,7 +84,7 @@ You can use the following properties:
 | langCode | No | 'en-us' | Currently only used for localising phrases within advertisements. |
 | debug | No | {Boolean} false | Enable debugging. Please keep it to false when publishing. |
 
-### Callbacks
+##### Callbacks
 You can hook into the following callbacks:
 
 | Callback | Returns | Description |
@@ -95,5 +94,5 @@ You can hook into the following callbacks:
 | onReady | {Object} - Player instance | When the HTML5 player is ready to play the video. This callback will only be returned when onStart and onFound have returned before. |
 | onError | {Object} - Error data | When any error happens inside of Tubia. |
 
-### Styling/ CSS
+#### Styling/ CSS
 The video player will be embedded straight into your web page as a component, so not within an iframe. This means you're free to completely style it to your wishes or even write plugins.
