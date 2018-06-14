@@ -54,6 +54,7 @@ It is also possible to embed the Tubia video player within a simple <iframe> ele
 </iframe>
 ```
 Use the following query variables. Descriptions of each variable can be found in the next chapter.
+
 | Property | Mandatory | Default |
 | --- | --- | --- |
 | publisherid | Yes | '' |
