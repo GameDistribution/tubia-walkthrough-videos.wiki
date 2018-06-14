@@ -50,7 +50,7 @@ It is also possible to embed the Tubia video player within a simple <iframe> ele
     frameborder="0" 
     allowfullscreen="allowfullscreen" 
     style="margin: 0px; padding: 0px;" width="640" height="480" 
-    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&pageurl=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&lang=[LANGUAGE CODE - REGION CODE]">
+    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&pageurl=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&langcode=[LANGUAGE CODE - REGION CODE]">
 </iframe>
 ```
 Use the following query variables. Descriptions of each variable can be found in the next chapter.
@@ -65,7 +65,7 @@ Use the following query variables. Descriptions of each variable can be found in
 | coloraccent | No | '' |
 | gdprtracking | Mandatory for European end-users | '' |
 | gdprtargeting | Mandatory for European end-users | '' |
-| lang | No | 'en-us' |
+| langcode | No | 'en-us' |
 | debug | No | '' |
 
 ## Callbacks & Properties
@@ -82,7 +82,7 @@ You can use the following properties:
 | colorAccent | No | {String} '' | The accent theme color of the HTML5 video player. |
 | gdprTracking | Mandatory for European end-users | {Boolean} null | Enable client tracking solutions. |
 | gdprTargeting | Mandatory for European end-users | {Boolean} null | Enable client advertisement targeting solutions. |
-| lang | No | 'en-us' | Currently only used for localising phrases within advertisements. |
+| langCode | No | 'en-us' | Currently only used for localising phrases within advertisements. |
 | debug | No | {Boolean} false | Enable debugging. Please keep it to false when publishing. |
 
 ### Callbacks
