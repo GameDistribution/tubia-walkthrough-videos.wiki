@@ -50,10 +50,20 @@ It is also possible to embed the Tubia video player within a simple <iframe> ele
     frameborder="0" 
     allowfullscreen="allowfullscreen" 
     style="margin: 0px; padding: 0px;" width="640" height="480" 
-    src="https://player.tubia.com/?pubid=[YOUR PUBLISHER ID HERE]&url=[URL ENCODED CURRENT PAGE URL]&title=[YOUR GAME ITS TITLE, ENCODED]&gameid=[YOUR GAME ITS IDENTIFIER]&lang=[GEO CODE]">
+    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&url=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&lang=[LANGUAGE CODE - REGION CODE]">
 </iframe>
 ```
-You can use all of the properties described below as query variables within the iframe source url.
+Use the following query variables. Descriptions of each variable can be found in the next chapter.
+| Property | Mandatory | Default |
+| --- | --- | --- |
+| publisherid | Yes | '' |
+| gameid | Yes | '' |
+| title | Yes | '' |
+| colormain | No | '' |
+| coloraccent | No | '' |
+| gdprtracking | Mandatory for European end-users | '' |
+| gdprtargeting | Mandatory for European end-users | '' |
+| lang | No | 'en-us' |
 
 ## Callbacks & Properties
 ### Properties
@@ -67,8 +77,8 @@ You can use the following properties:
 | title | Yes | {String} '' | The name of your game. This values is used within the video player, but we also use this data to match a video with your title. |
 | colorMain | No | {String} '' | The main theme color of the HTML5 video player. |
 | colorAccent | No | {String} '' | The accent theme color of the HTML5 video player. |
-| gdprTracking | Yes | {Boolean} null | Enable client tracking solutions. |
-| gdprTargeting | Yes | {Boolean} null | Enable client advertisement targeting solutions. |
+| gdprTracking | Mandatory for European end-users | {Boolean} null | Enable client tracking solutions. |
+| gdprTargeting | Mandatory for European end-users | {Boolean} null | Enable client advertisement targeting solutions. |
 | debug | No | {Boolean} false | Enable debugging. Please keep it to false when publishing. |
 
 ### Callbacks
