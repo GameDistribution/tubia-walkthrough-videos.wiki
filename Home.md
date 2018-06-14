@@ -6,7 +6,7 @@ Tubia.com offers walkthrough video’s to gaming publishers, for free. Many game
 Running into any issues? <a href="support@tubia.com" target="_blank">support@tubia.com</a>
 
 ## Implementation within a page
-The player should be implemented within a page by loading it through our CDN.
+The player should be implemented within a page by embedding it within a simple iframe or as web component.
 
 ### Embed as <iframe>
 It is also possible to embed the Tubia video player within a simple <iframe> element. However, you won't be able to hook into the callbacks.
