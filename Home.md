@@ -50,7 +50,7 @@ It is also possible to embed the Tubia video player within a simple <iframe> ele
     frameborder="0" 
     allowfullscreen="allowfullscreen" 
     style="margin: 0px; padding: 0px;" width="640" height="480" 
-    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&url=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&lang=[LANGUAGE CODE - REGION CODE]">
+    src="https://player.tubia.com/?publisherid=[YOUR PUBLISHER ID HERE]&gameid=[YOUR GAME ITS IDENTIFIER]&pageurl=[CURRENT PAGE URL ENCODED]&title=[YOUR GAME ITS URL ENCODED TITLE]&colormain=[PLAYER THEME HEX COLOR CODE]&coloraccent=[PLAYER THEME HEX COLOR CODE]&gdprtracking=[SET BY YOUR GDPR SOLUTION]&gdprtargeting=[SET BY YOUR GDPR SOLUTION]&lang=[LANGUAGE CODE - REGION CODE]">
 </iframe>
 ```
 Use the following query variables. Descriptions of each variable can be found in the next chapter.
@@ -60,6 +60,7 @@ Use the following query variables. Descriptions of each variable can be found in
 | publisherid | Yes | '' |
 | gameid | Yes | '' |
 | title | Yes | '' |
+| pageurl | Yes | '' |
 | colormain | No | '' |
 | coloraccent | No | '' |
 | gdprtracking | Mandatory for European end-users | '' |
