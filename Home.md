@@ -81,6 +81,7 @@ You can use the following properties:
 | gdprTracking | Mandatory for European end-users | {Boolean} null | Enable client tracking solutions. |
 | gdprTargeting | Mandatory for European end-users | {Boolean} null | Enable client advertisement targeting solutions. |
 | debug | No | {Boolean} false | Enable debugging. Please keep it to false when publishing. |
+| lang | No | 'en-us' | Currently only used for localising phrases within advertisements. |
 
 ### Callbacks
 You can hook into the following callbacks:
