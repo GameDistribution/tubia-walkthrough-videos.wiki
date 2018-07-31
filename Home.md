@@ -24,8 +24,8 @@ Use the following query variables.
 | Property | Mandatory | Default | Description |
 | --- | --- | --- | --- |
 | publisherid | Yes | '' | Your Tubia publisher identifier. |
-| gameid | Yes | '' | A unique identifier of your page content. We use this data to match a video with your identifier. |
-| title | Yes | '' | The name of your game. This values is used within the video player, but we also use this data to match a video with your title. Make sure its value is URL encoded. |
+| gameid | Yes | '' | A unique identifier of your **page** content. We use this data to match a video with your identifier. |
+| title | Yes | '' | The name of your game. This values is used within the video player, but we also use this data to match a video with your title. Make sure you escape any breaking quotes and such... |
 | pageurl | Yes | '' | The full URL of the current page, make sure its value is encoded. |
 | colormain | No | '' | The main theme color of the HTML5 video player, use a CSS hex code (ff0080), without the #. |
 | coloraccent | No | '' | The accent theme color of the HTML5 video player, use a CSS hex code (ff0080), without the #. |
