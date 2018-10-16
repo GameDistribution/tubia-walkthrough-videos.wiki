@@ -67,6 +67,9 @@ new Tubia.Player.default({
 });
 ```
 
+##### Matching video's
+Once successfully embedded it can take up to a day for a video to be matched with your game page.
+
 #### Callbacks & Properties
 ##### Properties
 You can use the following properties:
@@ -91,6 +94,7 @@ You can hook into the following callbacks:
 | --- | --- | --- |
 | onStart | nothing | The very first moment everything is initializing. |
 | onFound | {Object} - Video data | When a video - matching with your game - has been found. |
+| onNotFound | {String} - Error message | When a video - matching with your game - could not be found. |
 | onReady | {Object} - Player instance | When the HTML5 player is ready to play the video. This callback will only be returned when onStart and onFound have returned before. |
 | onError | {Object} - Error data | When any error happens inside of Tubia. |
 
